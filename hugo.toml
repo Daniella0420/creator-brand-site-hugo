@@ -1,0 +1,7 @@
+baseURL = "https://example.org/"
+languageCode = "en"
+title = "Brand Guard for Influencers"
+
+[params]
+  faceseekRef = "YOURCODE"
+  description = "Fake giveaways and scam DMs use creators' faces. Check regularly where yours is used."
